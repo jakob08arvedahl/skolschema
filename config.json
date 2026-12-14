@@ -1,0 +1,45 @@
+{
+ "host": "stenungsund.skola24.se",
+ "skola": "Nösnäsgymnasiet",
+ "klass": "24EKa",
+ "veckor_framat": 2,
+ "ta_bort": "^(öppet stöd|räknestuga|stöd$|matematik$|block$)",
+ "inte_mina_amnen": [
+  "Humanistisk och samhällsvetenskaplig specialisering",
+  "Mental träning",
+  "Naturkunskap 2",
+  "Matematik 2b",
+  "Svenska som andraspråk 3",
+  "Rätten och samhället",
+  "Psykologi 2a",
+  "Marknadsföring",
+  "Filosofi 1",
+  "Idrott och hälsa 2"
+ ],
+ "mina_grupper": {
+  "Matematik 3b": "ABT",
+  "Entreprenörskap och företagande": "JBI"
+ },
+ "inte_mina_tider": [
+  "1|09:30|Matematik 3b|LIS",
+  "1|10:00|Matematik 3b|LIS",
+  "1|12:40|Entreprenörskap och företagande|AJN",
+  "1|12:40|Entreprenörskap och företagande|OTL",
+  "2|09:00|Matematik 3b|JFN",
+  "2|09:00|Matematik 3b|LIS",
+  "2|11:40|Engelska 7|JIJ",
+  "2|11:40|Matematik 3b|JFN",
+  "2|11:40|Matematik 3b|LIS",
+  "3|10:05|Entreprenörskap och företagande|OTL",
+  "3|11:20|Lunch|",
+  "3|11:35|Lunch|",
+  "3|13:30|Matematik 3b|JFN",
+  "4|10:40|Entreprenörskap och företagande|AJN",
+  "4|10:40|Matematik 3b|JFN",
+  "5|09:55|Entreprenörskap och företagande|AJN",
+  "5|10:00|Entreprenörskap|OTL",
+  "5|11:45|Engelska 7|JIJ",
+  "5|12:20|Engelska 7|JIJ",
+  "5|14:30|Matematik 3b|LIS"
+ ]
+}
