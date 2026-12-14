@@ -1,0 +1,329 @@
+{
+ "updated": "20261214T142940Z",
+ "events": [
+  {
+   "date": "2026-12-14",
+   "start": "10:00:00",
+   "end": "11:10:00",
+   "title": "Engelska 7",
+   "rooms": [
+    "A22"
+   ],
+   "teachers": [
+    "JIJ"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "start": "11:20:00",
+   "end": "11:50:00",
+   "title": "Lunch",
+   "rooms": [
+    "Matsal A-plan"
+   ],
+   "teachers": []
+  },
+  {
+   "date": "2026-12-14",
+   "start": "12:05:00",
+   "end": "12:35:00",
+   "title": "Tid för mentor",
+   "rooms": [
+    "A42"
+   ],
+   "teachers": [
+    "MED,AJN"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "start": "12:40:00",
+   "end": "14:45:00",
+   "title": "Entreprenörskap och företagande",
+   "rooms": [
+    "A43"
+   ],
+   "teachers": [
+    "JBI"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "start": "15:00:00",
+   "end": "16:10:00",
+   "title": "Entreprenörskap",
+   "rooms": [
+    "A22"
+   ],
+   "teachers": [
+    "OTL"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "start": "09:35:00",
+   "end": "10:55:00",
+   "title": "Entreprenörskap och företagande",
+   "rooms": [
+    "A28"
+   ],
+   "teachers": [
+    "JBI"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "start": "10:55:00",
+   "end": "11:25:00",
+   "title": "Lunch",
+   "rooms": [
+    "Matsal A-plan"
+   ],
+   "teachers": []
+  },
+  {
+   "date": "2026-12-15",
+   "start": "11:45:00",
+   "end": "13:00:00",
+   "title": "Matematik 3b",
+   "rooms": [
+    "A28"
+   ],
+   "teachers": [
+    "ABT"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "start": "13:10:00",
+   "end": "14:40:00",
+   "title": "Religionskunskap 1",
+   "rooms": [
+    "A31"
+   ],
+   "teachers": [
+    "AWK"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "start": "14:50:00",
+   "end": "16:15:00",
+   "title": "Svenska 3",
+   "rooms": [
+    "A31"
+   ],
+   "teachers": [
+    "MJA"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "start": "10:05:00",
+   "end": "11:25:00",
+   "title": "Matematik 3b",
+   "rooms": [
+    "A41"
+   ],
+   "teachers": [
+    "ABT"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "start": "11:45:00",
+   "end": "12:15:00",
+   "title": "Lunch",
+   "rooms": [
+    "Matsal A-plan"
+   ],
+   "teachers": []
+  },
+  {
+   "date": "2026-12-16",
+   "start": "12:15:00",
+   "end": "13:20:00",
+   "title": "Entreprenörskap",
+   "rooms": [
+    "A22"
+   ],
+   "teachers": [
+    "OTL"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "start": "13:30:00",
+   "end": "18:00:00",
+   "title": "Julmarknad",
+   "rooms": [],
+   "teachers": []
+  },
+  {
+   "date": "2026-12-17",
+   "start": "10:50:00",
+   "end": "12:00:00",
+   "title": "Entreprenörskap",
+   "rooms": [
+    "A22"
+   ],
+   "teachers": [
+    "OTL"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "start": "12:00:00",
+   "end": "12:30:00",
+   "title": "Lunch",
+   "rooms": [
+    "Matsal A-plan"
+   ],
+   "teachers": []
+  },
+  {
+   "date": "2026-12-17",
+   "start": "12:45:00",
+   "end": "14:00:00",
+   "title": "Redovisning 2",
+   "rooms": [
+    "A31"
+   ],
+   "teachers": [
+    "AÖG"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "start": "08:35:00",
+   "end": "09:35:00",
+   "title": "Svenska 3",
+   "rooms": [
+    "A31"
+   ],
+   "teachers": [
+    "MJA"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "start": "11:10:00",
+   "end": "11:40:00",
+   "title": "Lunch",
+   "rooms": [
+    "Matsal A-plan"
+   ],
+   "teachers": []
+  },
+  {
+   "date": "2026-12-18",
+   "start": "11:50:00",
+   "end": "13:05:00",
+   "title": "Redovisning 2",
+   "rooms": [
+    "A26"
+   ],
+   "teachers": [
+    "AÖG"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "start": "13:15:00",
+   "end": "14:25:00",
+   "title": "Engelska 7",
+   "rooms": [
+    "A13"
+   ],
+   "teachers": [
+    "JIJ"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "start": "10:00:00",
+   "end": "11:10:00",
+   "title": "Engelska 7",
+   "rooms": [
+    "A22"
+   ],
+   "teachers": [
+    "JIJ"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "start": "11:20:00",
+   "end": "11:50:00",
+   "title": "Lunch",
+   "rooms": [
+    "Matsal A-plan"
+   ],
+   "teachers": []
+  },
+  {
+   "date": "2026-12-21",
+   "start": "12:05:00",
+   "end": "12:35:00",
+   "title": "Tid för mentor",
+   "rooms": [
+    "A42"
+   ],
+   "teachers": [
+    "MED,AJN"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "start": "12:40:00",
+   "end": "14:45:00",
+   "title": "Entreprenörskap och företagande",
+   "rooms": [
+    "A43"
+   ],
+   "teachers": [
+    "JBI"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "start": "15:00:00",
+   "end": "16:10:00",
+   "title": "Entreprenörskap",
+   "rooms": [
+    "A22"
+   ],
+   "teachers": [
+    "OTL"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "start": "09:30:00",
+   "end": "10:30:00",
+   "title": "Tomtestafett i sundahallen",
+   "rooms": [],
+   "teachers": []
+  },
+  {
+   "date": "2026-12-22",
+   "start": "10:35:00",
+   "end": "11:35:00",
+   "title": "Julavslutning i klassrum",
+   "rooms": [
+    "A110"
+   ],
+   "teachers": [
+    "AJN,MED"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "start": "11:35:00",
+   "end": "12:05:00",
+   "title": "Julavslutning i aulan 🎄🎅🤶",
+   "rooms": [],
+   "teachers": []
+  }
+ ]
+}
